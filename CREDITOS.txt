@@ -1,0 +1,22 @@
+CRÉDITOS DE IMAGEN
+
+Logo de la ninfa lutina y globos: dibujos originales hechos para este juego.
+Dibujos de las palabras: Noto Color Emoji, de Google (https://github.com/googlefonts/noto-emoji).
+Las imágenes de Noto Emoji tienen licencia Apache 2.0: https://www.apache.org/licenses/LICENSE-2.0
+Letra: DejaVu Sans Bold; su licencia está en fonts/LICENCIA_DejaVu.txt.
+
+CRÉDITOS DE AUDIO
+
+Música del menú, de niveles y de mini juegos, los efectos de interfaz y el abucheo: sonidos originales sintetizados para este juego.
+
+El archivo de ESC-50 (aplauso.ogg) proviene de https://github.com/karolpiczak/ESC-50 (Karol J. Piczak).
+La colección tiene licencia Creative Commons Atribución No Comercial 3.0:
+http://creativecommons.org/licenses/by-nc/3.0/
+No uses este sonido en un juego que vendas o con fines comerciales. Fue recortado y ajustado en volumen.
+
+aplauso.ogg: ESC-50 1-104089-A-22.wav (Freesound id 104089).
+
+
+PROGRAMAS USADOS EN LA VERSIÓN DE PYTHON
+Python (licencia PSF), pygame-ce y SDL (LGPL 2.1 y zlib), pywin32 (PSF), PyInstaller.
+nvdaControllerClient64.dll, de NV Access (LGPL 2.1).
