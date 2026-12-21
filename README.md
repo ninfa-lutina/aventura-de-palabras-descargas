@@ -1,11 +1,11 @@
-# Aventura de Palabras 10.0
+# Aventura de Palabras 10.1
 
 Juego de palabras accesible, para personas que ven y para personas ciegas. Se juega con voz, con teclado o con gestos, y también tocando la pantalla o con el mouse. Idiomas: español, inglés, portugués e italiano.
 
 ## Descargas
 
-- **Windows:** [Aventura-de-Palabras-10.0-Windows.zip](Aventura-de-Palabras-10.0-Windows.zip)
-- **Android:** [Aventura-de-Palabras-10.0-Android.apk](Aventura-de-Palabras-10.0-Android.apk)
+- **Windows:** [Aventura-de-Palabras-10.1-Windows.zip](Aventura-de-Palabras-10.1-Windows.zip)
+- **Android:** [Aventura-de-Palabras-10.1-Android.apk](Aventura-de-Palabras-10.1-Android.apk)
 
 ## Cómo instalar en Windows (64 bits)
 
@@ -18,10 +18,11 @@ Juego de palabras accesible, para personas que ven y para personas ciegas. Se ju
 
 1. Descarga el archivo .apk en el teléfono y ábrelo.
 2. Android pedirá permiso para instalar aplicaciones de esta fuente. Acéptalo.
-3. Con TalkBack activado se escribe con el teclado del teléfono. Con TalkBack desactivado el juego habla con la voz del sistema y se maneja con gestos, o se juega tocando la pantalla.
+3. Si tienes instalada una versión anterior a la 10.1, desinstálala antes, solo esta vez: la 10.1 estrena una firma propia. El progreso guardado en ese teléfono se pierde, así que guárdalo antes con Pasar el progreso. Desde la 10.1, las versiones nuevas se instalan encima.
+4. Con TalkBack activado se escribe con el teclado del teléfono. Con TalkBack desactivado el juego habla con la voz del sistema y se maneja con gestos, o se juega tocando la pantalla.
 
 ## Novedades
 
-Mini juegos nuevos: Memorice, El intruso, Letras dadas y Escalera de palabras. La 10.0 también se juega en Android con el mismo progreso que en Windows. El detalle está en [NOVEDADES.txt](NOVEDADES.txt).
+Mini juegos nuevos: Memorice, El intruso, Letras dadas y Escalera de palabras. La 10.0 también se juega en Android con el mismo progreso que en Windows. La 10.1 agrega el aviso de versión nueva: el juego avisa al abrir, una vez al día, y se puede buscar a mano con "Buscar actualizaciones" del menú principal. Es lo único para lo que usa internet: solo pide un archivo de texto y no envía ningún dato del jugador. El detalle está en [NOVEDADES.txt](NOVEDADES.txt).
 
 Hecho por ninfa lutina. Los créditos están en [CREDITOS.txt](CREDITOS.txt).
