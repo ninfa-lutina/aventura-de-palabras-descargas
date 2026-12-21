@@ -1,5 +1,5 @@
 ﻿AVENTURA DE PALABRAS: NOVEDADES DE TODAS LAS VERSIONES
-De la primera versión (1.0) a la más reciente (10.1).
+De la primera versión (1.0) a la más reciente (10.2).
 Las versiones 1.0 a 8.1 se hicieron con NVGT. Desde la 9.0 el juego está hecho en Python.
 
 ========================================
@@ -194,3 +194,6 @@ Aviso de versión nueva. El juego avisa al abrir, una vez al día, cuando hay un
 Sin internet, o si el archivo no responde en tres segundos, el juego no dice nada y arranca como siempre. Si dices que no, no vuelve a preguntar hasta el día siguiente.
 Android: el APK ahora se firma con una clave propia de Aventura de Palabras, no con la de depuración. Desde la 10.1 las versiones nuevas se instalan encima de la anterior sin perder el progreso. Solo esta vez hay que desinstalar la versión anterior, y se pierde el progreso guardado en ese teléfono; antes conviene guardarlo con Pasar el progreso.
 Android: la app pide ahora el permiso de internet, solo para el aviso de versión nueva.
+
+Versión 10.2
+Android: se corrigió el aviso de versión nueva, que decía que no había conexión a internet aunque la hubiera. El teléfono ahora pide el archivo de texto con las herramientas de Android, que sí reconocen los certificados de GitHub. En Windows no cambió nada.
