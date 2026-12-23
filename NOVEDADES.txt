@@ -1,5 +1,5 @@
 ﻿AVENTURA DE PALABRAS: NOVEDADES DE TODAS LAS VERSIONES
-De la primera versión (1.0) a la más reciente (10.3).
+De la primera versión (1.0) a la más reciente (10.4).
 Las versiones 1.0 a 8.1 se hicieron con NVGT. Desde la 9.0 el juego está hecho en Python.
 
 ========================================
@@ -209,3 +209,8 @@ Si los números del progreso guardado no cuadran, el juego lo dice una vez, no l
 El archivo de sonidos ahora está firmado: si alguien lo cambia, el juego lo avisa y sigue sin sonido.
 En Windows, los textos largos ya no se salen de su caja.
 Android: la búsqueda de versión nueva ya no frena el menú, y los avisos de progreso dañado también se dicen en Android.
+
+Versión 10.4
+Android: se arregló el cierre del juego al elegir "Buscar actualizaciones" (y "Pasar el progreso") cuando se juega con voz y gestos. Ahora, si no hay una versión nueva, dice "No hay actualizaciones disponibles. Tienes la última versión" y al elegir Volver regresa al menú principal.
+Android: el aviso de versión nueva al abrir ahora también llega mientras estás en el menú principal.
+Android: si un tablero falla al dibujarse, el juego sigue en vez de cerrarse.
