@@ -1,6 +1,6 @@
-version=10.4
-windows=https://github.com/ninfa-lutina/aventura-de-palabras-descargas/raw/main/Aventura-de-Palabras-10.4-Windows.zip
-android=https://github.com/ninfa-lutina/aventura-de-palabras-descargas/raw/main/Aventura-de-Palabras-10.4-Android.apk
+version=10.5
+windows=https://github.com/ninfa-lutina/aventura-de-palabras-descargas/raw/main/Aventura-de-Palabras-10.5-Windows.zip
+android=https://github.com/ninfa-lutina/aventura-de-palabras-descargas/raw/main/Aventura-de-Palabras-10.5-Android.apk
 notas=https://github.com/ninfa-lutina/aventura-de-palabras-descargas/blob/main/NOVEDADES.txt
-windows_sha256=0a41e3d0e529a056bde792e96ad9dda9fb52b93b71bae97b9dfd555cbdbad600
-android_sha256=e8ea53162ab2876d3b552e2a097dec878a081d38f7fbd3593265c2f46bfbcf28
+windows_sha256=a893e9151f2a79225310806ad8bb4900067b77135444d97db286908f30d6baa4
+android_sha256=e5b6e9cfdb055d5c787e1408182ae466f57a98434e2224896372034652b43bd6
