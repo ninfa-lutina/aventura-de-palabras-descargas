@@ -1,5 +1,5 @@
 ﻿AVENTURA DE PALABRAS: NOVEDADES DE TODAS LAS VERSIONES
-De la primera versión (1.0) a la más reciente (10.4).
+De la primera versión (1.0) a la más reciente (10.5).
 Las versiones 1.0 a 8.1 se hicieron con NVGT. Desde la 9.0 el juego está hecho en Python.
 
 ========================================
@@ -201,6 +201,7 @@ Android: se corrigió el aviso de versión nueva, que decía que no había conex
 Versión 10.3
 Actualizar es más fácil. Al encontrar una versión nueva, el juego pregunta "¿Deseas instalarla ahora?". Si dices que sí, la descarga: en Windows va a tu carpeta Descargas, con la voz diciendo el avance (Escape cancela); en Android la baja el teléfono y al terminar abres la notificación para instalarla. Nunca se descarga nada sin que lo pidas. Tu progreso se conserva en las dos.
 El juego aguanta mejor lo que le pase:
+Si al instalar en Android sale "error de paquete", es porque el teléfono tiene una versión de prueba anterior, instalada con otra firma. Pasa el progreso con un código o un archivo, desinstala, instala la nueva e importa el progreso. Nunca se entrega un APK de depuración.
 Si el progreso guardado está dañado, vuelve a la copia anterior, o conserva lo que se pudo leer, y avisa. Si no se puede guardar, lo dice una vez.
 Si falta la fuente o un sonido está dañado, el juego sigue. Si NVDA se cierra a mitad de una partida, habla la voz de Windows.
 Si una partida guardada está dañada, avisa y empieza una nueva. Al cerrar la ventana con una partida en curso, pregunta antes.
@@ -214,3 +215,9 @@ Versión 10.4
 Android: se arregló el cierre del juego al elegir "Buscar actualizaciones" (y "Pasar el progreso") cuando se juega con voz y gestos. Ahora, si no hay una versión nueva, dice "No hay actualizaciones disponibles. Tienes la última versión" y al elegir Volver regresa al menú principal.
 Android: el aviso de versión nueva al abrir ahora también llega mientras estás en el menú principal.
 Android: si un tablero falla al dibujarse, el juego sigue en vez de cerrarse.
+
+Versión 10.5
+Actualizar: si el archivo de versiones de la página llega mal, el juego lo dice sin culpar a tu conexión. Si anuncia una versión sin dirección, no te manda a ningún lado. En Windows la versión nueva se guarda en tu carpeta Descargas aunque se llame "Descargas", y el mensaje dice la carpeta real.
+Windows: el juego comprueba que las imágenes, la letra y el archivo de NVDA sean los originales. Si alguno no lo es, avisa una vez y sigue; el archivo de NVDA cambiado no se usa y el juego habla con la voz de Windows.
+Las claves de la firma ya no están escritas en el código, sino en el archivo claves.bin.
+Si el juego no puede crear su carpeta de siempre para guardar el progreso, usa otra fija, así lo guardado sigue ahí al volver a abrir, y lo avisa una vez.
