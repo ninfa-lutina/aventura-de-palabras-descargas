@@ -1,11 +1,11 @@
-# Aventura de Palabras 10.2
+# Aventura de Palabras 10.3
 
 Juego de palabras accesible, para personas que ven y para personas ciegas. Se juega con voz, con teclado o con gestos, y también tocando la pantalla o con el mouse. Idiomas: español, inglés, portugués e italiano.
 
 ## Descargas
 
-- **Windows:** [Aventura-de-Palabras-10.2-Windows.zip](Aventura-de-Palabras-10.2-Windows.zip)
-- **Android:** [Aventura-de-Palabras-10.2-Android.apk](Aventura-de-Palabras-10.2-Android.apk)
+- **Windows:** [Aventura-de-Palabras-10.3-Windows.zip](Aventura-de-Palabras-10.3-Windows.zip)
+- **Android:** [Aventura-de-Palabras-10.3-Android.apk](Aventura-de-Palabras-10.3-Android.apk)
 
 ## Cómo instalar en Windows (64 bits)
 
@@ -23,6 +23,6 @@ Juego de palabras accesible, para personas que ven y para personas ciegas. Se ju
 
 ## Novedades
 
-Mini juegos nuevos: Memorice, El intruso, Letras dadas y Escalera de palabras. La 10.0 también se juega en Android con el mismo progreso que en Windows. La 10.1 agrega el aviso de versión nueva: el juego avisa al abrir, una vez al día, y se puede buscar a mano con "Buscar actualizaciones" del menú principal. Es lo único para lo que usa internet: solo pide un archivo de texto y no envía ningún dato del jugador. El detalle está en [NOVEDADES.txt](NOVEDADES.txt).
+Mini juegos nuevos: Memorice, El intruso, Letras dadas y Escalera de palabras. La 10.0 también se juega en Android con el mismo progreso que en Windows. La 10.1 agrega el aviso de versión nueva: el juego avisa al abrir, una vez al día, y se puede buscar a mano con "Buscar actualizaciones" del menú principal. Es lo único para lo que usa internet: solo pide un archivo de texto y no envía ningún dato del jugador. La 10.3 pregunta "¿Deseas instalarla ahora?" al encontrar una versión nueva y la descarga si dices que sí. El detalle está en [NOVEDADES.txt](NOVEDADES.txt).
 
 Hecho por ninfa lutina. Los créditos están en [CREDITOS.txt](CREDITOS.txt).

@@ -1,5 +1,5 @@
 ﻿AVENTURA DE PALABRAS: NOVEDADES DE TODAS LAS VERSIONES
-De la primera versión (1.0) a la más reciente (10.2).
+De la primera versión (1.0) a la más reciente (10.3).
 Las versiones 1.0 a 8.1 se hicieron con NVGT. Desde la 9.0 el juego está hecho en Python.
 
 ========================================
@@ -197,3 +197,15 @@ Android: la app pide ahora el permiso de internet, solo para el aviso de versió
 
 Versión 10.2
 Android: se corrigió el aviso de versión nueva, que decía que no había conexión a internet aunque la hubiera. El teléfono ahora pide el archivo de texto con las herramientas de Android, que sí reconocen los certificados de GitHub. En Windows no cambió nada.
+
+Versión 10.3
+Actualizar es más fácil. Al encontrar una versión nueva, el juego pregunta "¿Deseas instalarla ahora?". Si dices que sí, la descarga: en Windows va a tu carpeta Descargas, con la voz diciendo el avance (Escape cancela); en Android la baja el teléfono y al terminar abres la notificación para instalarla. Nunca se descarga nada sin que lo pidas. Tu progreso se conserva en las dos.
+El juego aguanta mejor lo que le pase:
+Si el progreso guardado está dañado, vuelve a la copia anterior, o conserva lo que se pudo leer, y avisa. Si no se puede guardar, lo dice una vez.
+Si falta la fuente o un sonido está dañado, el juego sigue. Si NVDA se cierra a mitad de una partida, habla la voz de Windows.
+Si una partida guardada está dañada, avisa y empieza una nueva. Al cerrar la ventana con una partida en curso, pregunta antes.
+Pasar el progreso comprueba los números que llegan: un código o archivo con datos imposibles se rechaza y no cambia nada. La confirmación lee primero la fecha, luego los números, y recuerda que el código no dice de qué aparato viene.
+Si los números del progreso guardado no cuadran, el juego lo dice una vez, no los borra y no los muestra como récord.
+El archivo de sonidos ahora está firmado: si alguien lo cambia, el juego lo avisa y sigue sin sonido.
+En Windows, los textos largos ya no se salen de su caja.
+Android: la búsqueda de versión nueva ya no frena el menú, y los avisos de progreso dañado también se dicen en Android.
