@@ -1,5 +1,5 @@
 ﻿AVENTURA DE PALABRAS: NOVEDADES DE TODAS LAS VERSIONES
-De la primera versión (1.0) a la más reciente (10.5).
+De la primera versión (1.0) a la más reciente (10.6).
 Las versiones 1.0 a 8.1 se hicieron con NVGT. Desde la 9.0 el juego está hecho en Python.
 
 ========================================
@@ -221,3 +221,6 @@ Actualizar: si el archivo de versiones de la página llega mal, el juego lo dice
 Windows: el juego comprueba que las imágenes, la letra y el archivo de NVDA sean los originales. Si alguno no lo es, avisa una vez y sigue; el archivo de NVDA cambiado no se usa y el juego habla con la voz de Windows.
 Las claves de la firma ya no están escritas en el código, sino en el archivo claves.bin.
 Si el juego no puede crear su carpeta de siempre para guardar el progreso, usa otra fija, así lo guardado sigue ahí al volver a abrir, y lo avisa una vez.
+Versión 10.6
+Memorice: al empezar una partida nueva, todas las tarjetas se ven destapadas durante 10 segundos para que las memorices; a los 5 segundos se avisa, y luego se tapan y empieza el juego. Con la voz, al moverte por las tarjetas oyes cada palabra. Al seguir una partida guardada no hay memorización.
+Crucigrama en Android: ahora solo se usa el teclado de letras del juego; ya no aparece el teclado del teléfono.

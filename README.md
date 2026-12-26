@@ -1,11 +1,11 @@
-# Aventura de Palabras 10.5
+# Aventura de Palabras 10.6
 
 Juego de palabras accesible, para personas que ven y para personas ciegas. Se juega con voz, con teclado o con gestos, y también tocando la pantalla o con el mouse. Idiomas: español, inglés, portugués e italiano.
 
 ## Descargas
 
-- **Windows:** [Aventura-de-Palabras-10.5-Windows.zip](Aventura-de-Palabras-10.5-Windows.zip)
-- **Android:** [Aventura-de-Palabras-10.5-Android.apk](Aventura-de-Palabras-10.5-Android.apk)
+- **Windows:** [Aventura-de-Palabras-10.6-Windows.zip](Aventura-de-Palabras-10.6-Windows.zip)
+- **Android:** [Aventura-de-Palabras-10.6-Android.apk](Aventura-de-Palabras-10.6-Android.apk)
 
 ## Cómo instalar en Windows (64 bits)
 
