@@ -1,5 +1,5 @@
 ﻿AVENTURA DE PALABRAS: NOVEDADES DE TODAS LAS VERSIONES
-De la primera versión (1.0) a la más reciente (10.7).
+De la primera versión (1.0) a la más reciente (10.8).
 Las versiones 1.0 a 8.1 se hicieron con NVGT. Desde la 9.0 el juego está hecho en Python.
 
 ========================================
@@ -221,8 +221,13 @@ Actualizar: si el archivo de versiones de la página llega mal, el juego lo dice
 Windows: el juego comprueba que las imágenes, la letra y el archivo de NVDA sean los originales. Si alguno no lo es, avisa una vez y sigue; el archivo de NVDA cambiado no se usa y el juego habla con la voz de Windows.
 Las claves de la firma ya no están escritas en el código, sino en el archivo claves.bin.
 Si el juego no puede crear su carpeta de siempre para guardar el progreso, usa otra fija, así lo guardado sigue ahí al volver a abrir, y lo avisa una vez.
+
 Versión 10.6
 Memorice: al empezar una partida nueva, todas las tarjetas se ven destapadas durante 10 segundos para que las memorices; a los 5 segundos se avisa, y luego se tapan y empieza el juego. Con la voz, al moverte por las tarjetas oyes cada palabra. Al seguir una partida guardada no hay memorización.
 Crucigrama en Android: ahora solo se usa el teclado de letras del juego; ya no aparece el teclado del teléfono.
+
 Versión 10.7
-Multijugador en Windows y en Android: la sopa de letras por turnos entre dos personas, con salas de seis letras o números, nombres reservados con código de recuperación y chat con reglas, reporte y bloqueo. Todo lo que se oye también se ve en pantalla. Si el servidor no responde, el juego de un jugador funciona exactamente igual. El servidor del multijugador todavía no está publicado: hasta entonces el menú Multijugador lo avisa y todo lo demás funciona igual. Mira PRIVACIDAD.txt.
+Multijugador en Windows y en Android: la sopa de letras por turnos entre dos personas, con salas de seis letras o números, nombres reservados con código de recuperación y chat con reglas, reporte y bloqueo. Todo lo que se oye también se ve en pantalla. Si el servidor no responde, el juego de un jugador funciona exactamente igual. El multijugador necesita internet; sin conexión, todo lo demás funciona igual. Mira PRIVACIDAD.txt.
+
+Versión 10.8
+El multijugador ya se puede usar: el juego trae la dirección del servidor. Para jugar entre dos, uno crea la sala y le dice el código de seis letras o números al otro. Antes de entrar al chat se muestran las reglas; los mensajes se guardan 30 días para moderación. Mira PRIVACIDAD.txt.

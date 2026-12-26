@@ -1,0 +1,21 @@
+PRIVACIDAD DEL MULTIJUGADOR DE AVENTURA DE PALABRAS
+
+El juego de un jugador no usa internet para jugar ni envía ningún dato tuyo. Esto habla solo del multijugador, que es opcional.
+
+QUÉ SE GUARDA EN EL SERVIDOR
+Tu nombre (si reservaste uno): el nombre como lo escribiste, una huella del código que te permite recuperarlo, una huella de la clave de este aparato, la fecha en que se creó, la del último uso y el código de la sala que tienes abierta. Se borra solo a los 180 días sin usarlo, o antes si tú lo borras desde Multijugador, Mi nombre, Borrar mi nombre.
+Cada sala: el tablero, los nombres de las dos personas y las jugadas con su hora. Se borra sola 24 horas después del último movimiento, y 10 minutos después de terminar la partida. Si la cierras, se borra al momento.
+Los mensajes del chat: se guardan 30 días para moderación, igual que las marcas de reporte. El historial que se ve en la partida se borra al terminar la partida o al cerrar la sala.
+Sin nombre también se puede jugar: solo se lee el chat, no se escribe.
+
+QUÉ NO SE PIDE NI SE GUARDA
+No se pide tu nombre real, correo, teléfono ni edad. El juego no guarda tu dirección de internet. Pero tu conexión pasa por Cloudflare, el servicio donde está el servidor, y Cloudflare, como cualquier servicio de internet, ve la dirección de quien se conecta según sus propias reglas.
+
+COPIAS DE RECUPERACIÓN DE CLOUDFLARE
+Cloudflare puede conservar copias de recuperación de las bases de datos del servidor hasta 30 días. Por eso, algo que se borra del servidor puede seguir existiendo en esas copias durante ese tiempo, aunque el juego ya no lo muestre.
+
+EL CHAT
+El chat no tiene filtro de palabras: el juego no revisa lo que se escribe. Hay reglas, y para escribir se tienen que aceptar cada vez que se abre el juego. Se puede reportar un mensaje y bloquear a una persona. No hay privacidad absoluta: no escribas datos personales, como tu nombre completo, dirección, teléfono, escuela o edad.
+
+TUS DECISIONES
+Puedes jugar siempre sin multijugador, jugar sin nombre, borrar tu nombre y cerrar tu sala cuando quieras.
