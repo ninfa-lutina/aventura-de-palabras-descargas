@@ -21,6 +21,10 @@ Juego de palabras accesible, para personas que ven y para personas ciegas. Se ju
 3. Si tienes instalada una versión anterior a la 10.1 (la de depuración), desinstálala antes, solo esta vez: la 10.1 estrena una firma propia. El progreso guardado en ese teléfono se pierde, así que guárdalo antes con Pasar el progreso. Desde la 10.1, las versiones nuevas se instalan encima.
 4. Con TalkBack activado se escribe con el teclado del teléfono. Con TalkBack desactivado el juego habla con la voz del sistema y se maneja con gestos, o se juega tocando la pantalla.
 
+## Instalador para Windows
+
+[Aventura de Palabras.exe](Aventura%20de%20Palabras.exe) instala el juego sin pedir permisos de administrador y conserva tu progreso. Si Windows avisa que protegió tu PC, elige "Más información" y "Ejecutar de todas formas".
+
 ## Multijugador (nuevo, opcional)
 
 Sopa de letras por turnos entre dos personas, en Windows y Android. Una crea la sala y le dice a la otra el código de seis letras o números. Necesita internet. Para escribir en el chat hay que reservar un nombre; el chat no tiene filtro de palabras y los mensajes se guardan 30 días para moderación. No compartas datos personales. El detalle está en [PRIVACIDAD.txt](PRIVACIDAD.txt).
