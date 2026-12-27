@@ -1,5 +1,5 @@
 ﻿AVENTURA DE PALABRAS: NOVEDADES DE TODAS LAS VERSIONES
-De la primera versión (1.0) a la más reciente (10.10).
+De la primera versión (1.0) a la más reciente (11.0).
 Las versiones 1.0 a 8.1 se hicieron con NVGT. Desde la 9.0 el juego está hecho en Python.
 
 ========================================
@@ -237,3 +237,6 @@ Versión 10.9
 
 Versión 10.10
 En Android 12 o más, el juego puede instalar solo la versión nueva; después hay que volver a abrirlo. Rige al actualizar desde esta versión.
+
+Versión 11.0
+En Windows se corrige el aviso de error que podía aparecer al cerrarse el juego para actualizarse.
