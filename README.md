@@ -1,11 +1,11 @@
-# Aventura de Palabras 10.8
+# Aventura de Palabras 10.9
 
 Juego de palabras accesible, para personas que ven y para personas ciegas. Se juega con voz, con teclado o con gestos, y también tocando la pantalla o con el mouse. Idiomas: español, inglés, portugués e italiano.
 
 ## Descargas
 
-- **Windows:** [Aventura-de-Palabras-10.8-Windows.zip](Aventura-de-Palabras-10.8-Windows.zip)
-- **Android:** [Aventura-de-Palabras-10.8-Android.apk](Aventura-de-Palabras-10.8-Android.apk)
+- **Windows:** [Aventura-de-Palabras-10.9-Windows.zip](Aventura-de-Palabras-10.9-Windows.zip)
+- **Android:** [Aventura-de-Palabras-10.9-Android.apk](Aventura-de-Palabras-10.9-Android.apk)
 
 ## Cómo instalar en Windows (64 bits)
 
@@ -27,6 +27,6 @@ Sopa de letras por turnos entre dos personas, en Windows y Android. Una crea la 
 
 ## Novedades
 
-Mini juegos nuevos: Memorice, El intruso, Letras dadas y Escalera de palabras. La 10.0 también se juega en Android con el mismo progreso que en Windows. La 10.1 agrega el aviso de versión nueva: el juego avisa al abrir, una vez al día, y se puede buscar a mano con "Buscar actualizaciones" del menú principal. Para eso solo pide un archivo de texto y no envía ningún dato del jugador. La 10.3 pregunta "¿Deseas instalarla ahora?" al encontrar una versión nueva y la descarga si dices que sí. El detalle está en [NOVEDADES.txt](NOVEDADES.txt).
+Mini juegos nuevos: Memorice, El intruso, Letras dadas y Escalera de palabras. La 10.0 también se juega en Android con el mismo progreso que en Windows. La 10.1 agrega el aviso de versión nueva: el juego avisa al abrir, una vez al día, y se puede buscar a mano con "Buscar actualizaciones" del menú principal. Para eso solo pide un archivo de texto y no envía ningún dato del jugador. La 10.3 pregunta "¿Deseas instalarla ahora?" al encontrar una versión nueva y la descarga si dices que sí. La 10.9 actualiza sola al usar "Buscar actualizaciones": Windows se reemplaza y vuelve a abrirse, y Android abre el instalador. El detalle está en [NOVEDADES.txt](NOVEDADES.txt).
 
 Hecho por ninfa lutina. Los créditos están en [CREDITOS.txt](CREDITOS.txt).

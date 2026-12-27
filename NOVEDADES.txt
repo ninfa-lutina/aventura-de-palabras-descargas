@@ -1,5 +1,5 @@
 ﻿AVENTURA DE PALABRAS: NOVEDADES DE TODAS LAS VERSIONES
-De la primera versión (1.0) a la más reciente (10.8).
+De la primera versión (1.0) a la más reciente (10.9).
 Las versiones 1.0 a 8.1 se hicieron con NVGT. Desde la 9.0 el juego está hecho en Python.
 
 ========================================
@@ -231,3 +231,6 @@ Multijugador en Windows y en Android: la sopa de letras por turnos entre dos per
 
 Versión 10.8
 El multijugador ya se puede usar: el juego trae la dirección del servidor. Para jugar entre dos, uno crea la sala y le dice el código de seis letras o números al otro. Antes de entrar al chat se muestran las reglas; los mensajes se guardan 30 días para moderación. Mira PRIVACIDAD.txt.
+
+Versión 10.9
+"Buscar actualizaciones" ahora actualiza solo: en Windows el juego se cierra, se actualiza y se vuelve a abrir; en Android se abre el instalador y eliges Actualizar. Rige desde esta versión en adelante. En Android, los nombres, los códigos y el chat se escriben con el teclado del teléfono.
