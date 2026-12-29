@@ -4,15 +4,16 @@ Juego de palabras accesible, para personas que ven y para personas ciegas. Se ju
 
 ## Descargas
 
-- **Windows:** [Aventura-de-Palabras-11.1-Windows.zip](Aventura-de-Palabras-11.1-Windows.zip)
+- **Windows:** [Aventura de Palabras.exe](Aventura%20de%20Palabras.exe) (instalador)
 - **Android:** [Aventura-de-Palabras-11.1-Android.apk](Aventura-de-Palabras-11.1-Android.apk)
 
 ## Cómo instalar en Windows (64 bits)
 
-1. Extrae todo el ZIP en una carpeta. No abras el juego desde dentro del ZIP.
-2. Abre la carpeta AventuraDePalabras y ejecuta AventuraDePalabras.exe. Deja la carpeta _internal junto al .exe.
+1. Descarga el instalador y ábrelo. No pide permisos de administrador y conserva tu progreso.
+2. Si Windows muestra "Windows protegió su PC", elige Más información y Ejecutar de todas formas. Pasa porque el programa no tiene firma digital.
 3. Con NVDA abierto, el juego habla por NVDA. Si NVDA está cerrado, usa la voz de Windows.
-4. Si Windows muestra "Windows protegió su PC", elige Más información y Ejecutar de todas formas. Pasa porque el programa no tiene firma digital.
+
+El archivo .zip que aparece en la lista de archivos lo usa el juego para actualizarse solo; no hace falta descargarlo.
 
 ## Cómo instalar en Android
 
@@ -20,10 +21,6 @@ Juego de palabras accesible, para personas que ven y para personas ciegas. Se ju
 2. Android pedirá permiso para instalar aplicaciones de esta fuente. Acéptalo.
 3. Si tienes instalada una versión anterior a la 10.1 (la de depuración), desinstálala antes, solo esta vez: la 10.1 estrena una firma propia. El progreso guardado en ese teléfono se pierde, así que guárdalo antes con Pasar el progreso. Desde la 10.1, las versiones nuevas se instalan encima.
 4. Con TalkBack activado se escribe con el teclado del teléfono. Con TalkBack desactivado el juego habla con la voz del sistema y se maneja con gestos, o se juega tocando la pantalla.
-
-## Instalador para Windows
-
-[Aventura de Palabras.exe](Aventura%20de%20Palabras.exe) instala el juego sin pedir permisos de administrador y conserva tu progreso. Si Windows avisa que protegió tu PC, elige "Más información" y "Ejecutar de todas formas".
 
 ## Multijugador (nuevo, opcional)
 
