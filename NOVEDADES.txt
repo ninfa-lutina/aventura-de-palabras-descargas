@@ -1,5 +1,5 @@
 ﻿AVENTURA DE PALABRAS: NOVEDADES DE TODAS LAS VERSIONES
-De la primera versión (1.0) a la más reciente (11.0).
+De la primera versión (1.0) a la más reciente (11.1).
 Las versiones 1.0 a 8.1 se hicieron con NVGT. Desde la 9.0 el juego está hecho en Python.
 
 ========================================
@@ -240,3 +240,6 @@ En Android 12 o más, el juego puede instalar solo la versión nueva; después h
 
 Versión 11.0
 En Windows se corrige el aviso de error que podía aparecer al cerrarse el juego para actualizarse.
+
+Versión 11.1
+El multijugador ya no es solo la sopa de letras: en Windows y en Android, entre dos personas, también se juega Memorice, Ahorcado, Pasapalabra y Bachillerato. Las reglas de cada uno están en "Cómo jugar". Para jugar entre dos, ambos necesitan la versión 11.1.

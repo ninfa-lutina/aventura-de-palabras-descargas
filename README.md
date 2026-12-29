@@ -1,11 +1,11 @@
-# Aventura de Palabras 11.0
+# Aventura de Palabras 11.1
 
 Juego de palabras accesible, para personas que ven y para personas ciegas. Se juega con voz, con teclado o con gestos, y también tocando la pantalla o con el mouse. Idiomas: español, inglés, portugués e italiano.
 
 ## Descargas
 
-- **Windows:** [Aventura-de-Palabras-11.0-Windows.zip](Aventura-de-Palabras-11.0-Windows.zip)
-- **Android:** [Aventura-de-Palabras-11.0-Android.apk](Aventura-de-Palabras-11.0-Android.apk)
+- **Windows:** [Aventura-de-Palabras-11.1-Windows.zip](Aventura-de-Palabras-11.1-Windows.zip)
+- **Android:** [Aventura-de-Palabras-11.1-Android.apk](Aventura-de-Palabras-11.1-Android.apk)
 
 ## Cómo instalar en Windows (64 bits)
 
@@ -27,7 +27,7 @@ Juego de palabras accesible, para personas que ven y para personas ciegas. Se ju
 
 ## Multijugador (nuevo, opcional)
 
-Sopa de letras por turnos entre dos personas, en Windows y Android. Una crea la sala y le dice a la otra el código de seis letras o números. Necesita internet. Para escribir en el chat hay que reservar un nombre; el chat no tiene filtro de palabras y los mensajes se guardan 30 días para moderación. No compartas datos personales. El detalle está en [PRIVACIDAD.txt](PRIVACIDAD.txt).
+Sopa de letras, Memorice, Ahorcado, Pasapalabra y Bachillerato entre dos personas, en Windows y Android. Las dos necesitan la versión 11.1. Una crea la sala y le dice a la otra el código de seis letras o números. Necesita internet. Para escribir en el chat hay que reservar un nombre; el chat no tiene filtro de palabras y los mensajes se guardan 30 días para moderación. No compartas datos personales. El detalle está en [PRIVACIDAD.txt](PRIVACIDAD.txt).
 
 ## Novedades
 
